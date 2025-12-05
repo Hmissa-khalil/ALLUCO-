@@ -1,0 +1,78 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Output build
+dist/
+build/
+
+# Local environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Optional caches / artifacts
+.cache/
+.eslintcache
+.parcel-cache/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Tailwind generated files (if any)
+*.css.map
+
+# Lock files (optional)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Storybook
+.storybook-out/
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Build artifacts
+*.pid
+*.seed
+*.log
+
+# Local SQLite databases (if any)
+*.db
+*.sqlite
+*.sqlite3
+
+# JetBrains IDE
+*.iml
+.next/
